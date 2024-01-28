@@ -11,5 +11,4 @@ Data Portability: Where applicable, you have the right to be provided with your 
 Consent Withdrawal: If our processing is based on your consent, you have the right to withdraw consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal.
 To exercise these rights, please contact us using the contact information provided in the policy.
 
-Note: Your rights might vary depending on the laws in your jurisdiction.
 
